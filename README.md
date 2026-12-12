@@ -1,6 +1,6 @@
 ## Jeff Kaiser
 
-Musician, media technologist, and scholar. Professor of Music Technology and Composition at the University of Central Missouri. I build software for live electronic music, mostly in Max and Max for Live, much of it first made for my own performances and recordings.
+Musician, technologist, scholar, trumpet player, composer and conductor creating experimental, interactive, live electronic music. Professor of Music Technology and Composition at the University of Central Missouri. I build software for live electronic music, mostly in Max and Max for Live, much of it first made for my own performances and recordings.
 
 **Main site: [jeffkaiser.com](https://jeffkaiser.com/)** · [Software](https://jeffkaiser.com/software/) · [Music](https://jeffkaiser.com/music/) · [Scholarship](https://jeffkaiser.com/scholarship/)
 
