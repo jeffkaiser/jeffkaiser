@@ -10,8 +10,8 @@ All free to download from [jeffkaiser.com/software](https://jeffkaiser.com/softw
 
 | | |
 |---|---|
-| [Meltissimo](https://jeffkaiser.com/product/meltissimo/) | Lo-fi tape processor for live audio (VST3, AU, Max, and Max for Live) |
-| [Granulissimo](https://jeffkaiser.com/product/granulissimo/) | Live-input granular processor: VST3 (Mac/Windows), AU, Max, and Max for Live |
+| [Meltissimo](https://jeffkaiser.com/product/meltissimo/) | Lo-fi tape processor for live audio (VST3 (Mac/Windows/Linux), AU, Max, and Max for Live) |
+| [Granulissimo](https://jeffkaiser.com/product/granulissimo/) | Live-input granular processor: VST3 (Mac/Windows/Linux), AU, Max, and Max for Live |
 | [KaiGen](https://jeffkaiser.com/product/kaigen-interactive-and-generative-software-by-jeff-kaiser-max-for-live-plugins-and-max-projects/) | Interactive and generative Max for Live plugins and Max projects |
 | [KaiserLooper](https://jeffkaiser.com/product/kaiserlooper-live-looping-software-for-max/) | Live looping software for Max |
 | [Speed Control](https://jeffkaiser.com/product/speed-control-max-for-live-plugin-midi-keyboard-looper-speed/) | Max for Live plugin: set the speed of Ableton’s Looper from a MIDI keyboard |
