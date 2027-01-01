@@ -10,7 +10,7 @@ All free to download from [jeffkaiser.com/software](https://jeffkaiser.com/softw
 
 | | |
 |---|---|
-| [Meltissimo](https://jeffkaiser.com/product/meltissimo/) | Meltissimo: lo-fi tape processor for live audio (VST3, AU, Max, and Max for Live) |
+| [Meltissimo](https://jeffkaiser.com/product/meltissimo/) | Lo-fi tape processor for live audio (VST3, AU, Max, and Max for Live) |
 | [Granulissimo](https://jeffkaiser.com/product/granulissimo/) | Live-input granular processor: VST3 (Mac/Windows), AU, Max, and Max for Live |
 | [KaiGen](https://jeffkaiser.com/product/kaigen-interactive-and-generative-software-by-jeff-kaiser-max-for-live-plugins-and-max-projects/) | Interactive and generative Max for Live plugins and Max projects |
 | [KaiserLooper](https://jeffkaiser.com/product/kaiserlooper-live-looping-software-for-max/) | Live looping software for Max |
